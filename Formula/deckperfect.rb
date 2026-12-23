@@ -1,10 +1,9 @@
 class Deckperfect < Formula
   desc "Renders Markdown presentations as PDF and presents them on screen"
   homepage "https://github.com/sammyrulez/deckperfect"
-  license "MIT"
   url "https://github.com/sammyrulez/deckperfect/releases/download/v0.1.0/deckperfect-v0.1.0-macos-universal.tar.gz"
-  version "0.1.0"
   sha256 "25a53f408bde1eecebc9729a51dcbd5bc97cd7f0f3810f3c4d9aca9942231b9e"
+  license "MIT"
 
   depends_on macos: :ventura
 
